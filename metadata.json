@@ -1,0 +1,6 @@
+{
+  "name": "Clínica Dra. Carolina",
+  "description": "Clínica estética avançada de Toxina Botulínica de alta precisão liderada pela Dra. Carolina Oliveira Lima Ferreira.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

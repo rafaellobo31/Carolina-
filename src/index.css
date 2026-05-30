@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Manrope:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Manrope", "Inter", sans-serif;
+  
+  --color-brand-primary: #1a1a1a;
+  --color-brand-primary-light: #524d46;
+  --color-brand-primary-fixed: #efede8;
+  --color-brand-secondary: #3d3b37;
+  --color-brand-secondary-container: #efede8;
+  --color-brand-surface: #f5f2ed;
+  --color-brand-surface-container: #efede8;
+  --color-brand-surface-low: #faf8f5;
+  --color-brand-surface-high: #e6e3dd;
+  --color-gold-accent: #b08d57;
+  --color-charcoal-text: #1a1a1a;
+  --color-soft-rose: #eed9d0;
+}
+
+/* Custom glassmorphism and smooth aesthetics helper classes */
+.glass {
+  background: rgba(250, 249, 246, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-dark {
+  background: rgba(47, 49, 47, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Smooth transition for details summary or interactive triggers */
+details summary::-webkit-details-marker {
+  display: none;
+}
+
